@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momen Kristiawan Halawa - CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 800px;
+            width: 100%;
+            display: flex;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        /* SIDEBAR STYLES */
+        .sidebar {
+            background-color: #c9d1d9;
+            width: 35%;
+            padding: 40px 30px;
+            color: #333;
+        }
+
+        .profile-img img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .sidebar h3 {
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            border-bottom: 1px solid #333;
+            margin: 25px 0 15px 0;
+            padding-bottom: 5px;
+            text-align: left;
+        }
+
+        .sidebar p, .sidebar li {
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+            list-style: none;
+            text-align: left;
+        }
+
+        /* MAIN CONTENT STYLES */
+        .main-content {
+            width: 65%;
+            padding: 40px;
+            color: #444;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 400;
+            color: #222;
+            margin-bottom: 5px;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 5px;
+            margin-bottom: 40px;
+            color: #666;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            margin-top: 30px;
+            color: #333;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #ccc;
+            margin: 5px 0 15px 0;
+        }
+
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item h4 {
+            font-size: 0.95rem;
+            margin-bottom: 5px;
+            color: #222;
+        }
+
+        p, li {
+            font-size: 0.85rem;
+            line-height: 1.6;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 15px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                flex-direction: column;
+                width: 100%;
+                margin: 0;
+            }
+            .sidebar, .main-content {
+                width: 100%;
+                padding: 20px;
+            }
+            .sidebar {
+                order: 2;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+            header h2 {
+                font-size: 1rem;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="profile-img">
+                <img src="Foto Cv.jpeg" alt="Photo of Momen Kristiawan Halawa">
+            </div>
+
+            <section class="contact">
+                <h3>CONTACT</h3>
+                <p>+62 896-3672-9621 📞</p>
+                <p>momenhalawa211@gmail.com ✉</p>
+                <p><a href="https://www.linkedin.com/in/momen-kristiawan-halawa-a45a0b308" target="_blank">LinkedIn Profile</a> 🌐</p>
+                <p>Tangerang, Banten 📍</p>
+            </section>
+
+            <section class="hobbies">
+                <h3>HOBBIES</h3>
+                <ul>
+                    <li>Climbing</li>
+                    <li>Video Games</li>
+                    <li>Puzzles</li>
+                </ul>
+            </section>
+
+            <section class="soft-skills">
+                <h3>SOFT SKILLS</h3>
+                <ul>
+                    <li>Responsible</li>
+                    <li>Teamwork</li>
+                    <li>Discipline</li>
+                </ul>
+            </section>
+
+            <section class="hard-skills">
+                <h3>HARD SKILLS</h3>
+                <ul>
+                    <li>Microsoft Office</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>GIT</li>
+                    <li>Accurate System, Odoo & AS</li>
+                </ul>
+            </section>
+
+            <section class="languages">
+                <h3>LANGUAGES</h3>
+                <p><strong>Indonesian</strong> // Native</p>
+                <p><strong>English</strong> // Basic</p>
+            </section>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Momen Kristiawan Halawa</h1>
+                <h2>Sales Order & Billing Administrator</h2>
+            </header>
+
+            <section>
+                <h3>ABOUT ME</h3>
+                <hr>
+                <p>Active student with a combination of administrative and information technology skills. Experienced in handling the billing cycle and creating accurate invoices, as well as proficient in building web content structures with HTML/CSS. Possesses strong documentation skills and high dedication to operational efficiency.</p>
+            </section>
+
+            <section>
+                <h3>WORK EXPERIENCE</h3>
+                <hr>
+                <div class="item">
+                    <h4>PT Maju Gemilang Persada // Billing Administrator // 2025 - Present</h4>
+                    <ul>
+                        <li>Ensuring delivered goods or provided services are promptly converted into official invoices for company payment receipt</li>
+                        <li>Verifying order data, prices, discounts, and taxes (VAT) accuracy before invoice issuance</li>
+                        <li>Monitoring paid and due invoices status</li>
+                        <li>Providing explanations or revisions if clients identify invoice errors</li>
+                    </ul>
+                </div>
+                <div class="item">
+                    <h4>PT Paloe Permata Pangan // Sales Order Admin (SO) // 2024 - 2025</h4>
+                    <ul>
+                        <li>Processing orders received from sales team or customers</li>
+                        <li>Entering order data into company systems (Accurate, Odoo, or Excel)</li>
+                        <li>Converting customer/sales requests into warehouse/production work instructions</li>
+                        <li>Monitoring order status from stock, packaging, to customer receipt</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h3>EDUCATION</h3>
+                <hr>
+                <div class="item">
+                    <ul>
+                        <li><h4>Utpadaka Swastika University // Bachelor's Degree in Information Technology // 2025 - Present</h4></li>
+                         <li> <h4>Bhakti Insani Vocational High School (SMK), Bogor City // Computer and Network Engineering (TKJ) // 2020 - 2023</h4></li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
